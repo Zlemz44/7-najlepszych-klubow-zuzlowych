@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Jakub Łuniewski">
+<meta name="description" content="Ankieta o kibicowaniu żużlowym oraz mapa stadionu.">
+<meta name="keywords" content="żużel, speedway, kluby żużlowe, Ekstraliga, Sparta Wrocław, Unia Leszno, Apator Toruń">
+<title>Ankieta i mapa – 7 najlepszych klubów żużlowych</title>
+<link rel="stylesheet" href="styl.css">
+</head>
+<body>
+<header>
+<a class="logo" href="index.html"><span>7 najlepszych</span> <b>KLUBÓW ŻUŻLOWYCH</b></a>
+<input type="checkbox" id="burger" aria-label="Menu"><label for="burger" class="burger">☰ Menu</label>
+<div class="track" aria-hidden="true"></div>
+<nav><ul><li><a href="index.html">Start</a></li><li><a href="kluby.html">Kluby</a></li><li><a href="ankieta.html" class="act">Ankieta i mapa</a></li></ul></nav>
+</header>
+<main><h1>Ankieta kibica</h1>
+<form action="#" method="post">
+<p><label>Imię: <input type="text" name="imie" required></label></p>
+<p><label>Wiek: <input type="number" name="wiek" min="5" max="120"></label></p>
+<fieldset><legend>Jak często chodzisz na żużel?</legend>
+<label><input type="radio" name="czest" value="czesto" checked> często</label>
+<label><input type="radio" name="czest" value="rzadko"> rzadko</label>
+<label><input type="radio" name="czest" value="nigdy"> nigdy</label></fieldset>
+<fieldset><legend>Które kluby lubisz? (wielokrotny wybór)</legend>
+<label><input type="checkbox" name="k" value="sparta"> Sparta</label>
+<label><input type="checkbox" name="k" value="leszno"> Leszno</label>
+<label><input type="checkbox" name="k" value="torun"> Toruń</label>
+<label><input type="checkbox" name="k" value="gorzow"> Gorzów</label></fieldset>
+<p><label>Ulubiony klub: <select name="ulub"><option>Sparta Wrocław</option><option>Unia Leszno</option><option>Apator Toruń</option><option>Stal Gorzów</option><option>Falubaz</option><option>Unia Tarnów</option><option>Motor Lublin</option></select></label></p>
+<p><label>Uwagi:<br><textarea name="uwagi" rows="4"></textarea></label></p>
+<p><button type="submit">Wyślij</button> <button type="reset">Wyczyść</button></p></form>
+<section><h2>Mapa – MotoArena Toruń</h2>
+<iframe title="Mapa Google" src="https://maps.google.com/maps?q=MotoArena+Toru%C5%84&amp;output=embed" width="600" height="400" loading="lazy"></iframe></section></main>
+<footer><p>&copy; 2026 Jakub Łuniewski, klasa 2tb</p></footer>
+</body>
+</html>
